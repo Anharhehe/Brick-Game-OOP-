@@ -1,0 +1,9 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "/home/ibrahim/Downloads/ProjectforK/Project",
+            "binaryPath": "/home/ibrahim/Downloads/ProjectforK/Project/game",
+            "binaryArgs": []
+        }
+    ]
+}
